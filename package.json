@@ -1,0 +1,42 @@
+{
+  "name": "graduationproject",
+  "version": "1.0.0",
+  "description": "Production-ready Express and MongoDB REST API with clean architecture",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "nodemon": "nodemon server.js",
+    "test": "echo \"No tests configured yet\"",
+    "docs:export": "node tools/export-openapi-json.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^1.41.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.3.2",
+    "firebase-admin": "^13.8.0",
+    "google-auth-library": "^10.6.2",
+    "joi": "^18.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.19.2",
+    "mongoose-paginate-v2": "^1.9.4",
+    "multer": "^2.1.1",
+    "resend": "^6.10.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1",
+    "winston": "^3.19.0",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
